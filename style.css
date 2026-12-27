@@ -1,0 +1,170 @@
+body
+{
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+/*----------------------------Main----------------------------*/
+.main
+{   min-height: 100%;
+    background-position: center;
+    background-image: url(images/drew-coffman-1872.jpg);
+    background-size: cover;
+    text-align: center;
+}  
+
+.contanier
+{ 
+    width: 90%;
+    padding: 20px;
+    margin: auto;
+}
+.nav img
+{
+    float: left;
+    width: 200px;
+}
+.nav ul
+{
+    float: right;
+    list-style-type: none;
+}
+.nav a
+{
+     color: white;
+     text-decoration: none;
+}
+.nav li
+{
+    list-style-type: none;
+    float: left;
+    margin: 20px;  
+   
+}
+.clear
+{
+    clear: both;
+}
+.main .content
+{
+    color: white;
+    text-align: center;
+    padding-top: 75px;
+    max-width: 600px;
+    margin-top: 300px;
+    margin:auto;
+}
+ button
+{
+ color: white;
+ margin-top: 100px;
+ padding: 20px 30px;
+ border-radius: 5px;
+}
+.content .btn1
+{
+ background-color: #8e7754;
+ border: 2px solid #8e7754;
+}
+.content .btn2
+{
+    background-color: transparent;
+    border: 2px solid white;
+}
+
+
+/*-------------------------About--------------------*/
+.about
+{
+     padding: 50px;
+     margin-left: 50px;
+     margin-right: 200px;
+}
+
+.about .item  img
+{
+   border-radius: 100%;
+   border:  rgba(0, 0, 0, .15) solid 1px;
+    width: 45px;
+}
+.con
+{
+    width: 45%;
+ display: inline-block;   
+}
+.about .content1
+{
+    width: 100%;
+    margin: auto;
+}
+ .about .img
+{ 
+ display: inline-block;
+ width: 45%;
+}
+
+.img img
+{
+    width: 100%;
+}
+.about .contanier
+{
+ width: 100%;
+}
+
+.content1 h2
+{
+    line-height: normal;
+    color: black;
+
+}
+.icon p
+{   padding-left: 10px;
+    line-height: normal;
+    color: black;
+
+}
+
+/*-------------------------Location--------------------*/
+.location
+{
+    background-color: #fff;
+    padding: 100px 0;
+    margin: 50px;
+}
+.location img
+{
+    width: 49.5%;
+    display: inline-block;
+    vertical-align: middle;
+}
+.location .content2
+{     
+    font-size: 18px;
+    line-height: 1.9;
+    width: 49.5%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/*-------------------------Offer--------------------*/
+.offer .content3
+{
+   text-align: middle;
+}
+.item img
+{
+    width:100%;
+}
+
+.offer .item
+{
+    background-color:rgb(255, 254, 254);
+    width: 30%;
+    padding:20px;
+    display: inline-block;
+}
+.offer h2 ,p
+{
+    text-align: center;
+}
+/*------------------------Contact ---------------------*/
